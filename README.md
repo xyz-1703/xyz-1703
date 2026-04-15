@@ -51,16 +51,9 @@
 
 ---
 
-## 📈 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME)
-
----
-
 ## 🌱 Currently Learning
 - Building scalable AI applications
-
+- Advanced AI concepts
 ---
 
 ## 📫 Connect With Me
